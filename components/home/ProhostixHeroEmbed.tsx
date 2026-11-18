@@ -59,11 +59,11 @@ export default function ProhostixHeroEmbed({ active }: ProhostixHeroEmbedProps) 
             </div>
 
             <h1 className={`${layout.headline} ${styles.headline}`}>
-              <span>Custom</span>
+              <span>Ready-built</span>
               <span>Software</span>
-              <span>Studio</span>
+              <span>Products</span>
             </h1>
-            <p className={`${layout.headlineNote} ${styles.headlineNote}`}>Strategy, product design and engineering brought together to build systems that scale with you.</p>
+            <p className={`${layout.headlineNote} ${styles.headlineNote}`}>Launch-ready ERP, CRM and SaaS products you can deploy in days, not months, and tailor to your workflow.</p>
 
             <div className={`${layout.metrics} ${styles.metrics}`} aria-label="Our approach">
               <div className={`${layout.metric} ${layout.metricLight}`}>

@@ -13,11 +13,11 @@ export default function HeroOrange() {
                 </div>
 
                 <h1 id="orange-hero-title" className={styles.headline}>
-                    <span>Custom</span>
+                    <span>Ready-built</span>
                     <span>Software</span>
-                    <span>Studio</span>
+                    <span>Products</span>
                 </h1>
-                <p className={styles.headlineNote}>Strategy, product design and engineering brought together to build systems that scale with you.</p>
+                <p className={styles.headlineNote}>Launch-ready ERP, CRM and SaaS products you can deploy in days, not months, and tailor to your workflow.</p>
 
                 <HeroCrmShowcase />
 
