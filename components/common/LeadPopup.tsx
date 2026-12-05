@@ -8,8 +8,6 @@ import { countries } from '@/config/countries';
 import api from '@/utils/api';
 
 const DELAY_MS = 5000;                // show after 5 seconds on the site
-const SNOOZE_MS = 3 * 24 * 60 * 60 * 1000; // don't show again for 3 days after close/submit
-const STORAGE_KEY = 'px_lead_popup_until';
 
 const EMPTY = { name: '', email: '', countryName: 'India', countryCode: '+91', phoneNumber: '', description: '' };
 
@@ -25,17 +23,12 @@ const LeadPopup = () => {
 
     useEffect(() => {
         if (skip) return;
-        try {
-            const until = Number(localStorage.getItem(STORAGE_KEY) || 0);
-            if (until > Date.now()) return;
-        } catch { /* storage blocked: still show once per page load */ }
         const t = setTimeout(() => setOpen(true), DELAY_MS);
         return () => clearTimeout(t);
     }, [skip]);
 
     const close = () => {
         setOpen(false);
-        try { localStorage.setItem(STORAGE_KEY, String(Date.now() + SNOOZE_MS)); } catch { /* ignore */ }
     };
 
     useEffect(() => {
@@ -85,7 +78,6 @@ const LeadPopup = () => {
                 timeline: 'ASAP',
             });
             setDone(true);
-            try { localStorage.setItem(STORAGE_KEY, String(Date.now() + SNOOZE_MS)); } catch { /* ignore */ }
         } catch (err) {
             setError(typeof err === 'string' ? err : 'Could not send your message. Please try again.');
         } finally {
