@@ -8,6 +8,7 @@ import { ProgressLoader } from "../ui/Skeleton";
 import { useNavigationQuery, useSettingsQuery, usePrefetch, useUserProfile } from "@/hooks/usePageData";
 import { useViewport } from "@/hooks/useViewport";
 import { usePathname } from "next/navigation";
+import LeadPopup from "../common/LeadPopup";
 import ProhostixHeroEmbed from "@/components/home/ProhostixHeroEmbed";
 
 const SiteLayout = ({ children }: { children: React.ReactNode }) => {
@@ -114,6 +115,8 @@ const SiteLayout = ({ children }: { children: React.ReactNode }) => {
                 {/* ===== FOOTER ===== */}
                 <Footer />
             </main>
+
+            <LeadPopup />
         </div>
     );
 };
