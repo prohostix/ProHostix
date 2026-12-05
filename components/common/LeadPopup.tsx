@@ -7,7 +7,7 @@ import { X, Send, CheckCircle2, User, Mail, Phone, AlertCircle, Globe } from 'lu
 import { countries } from '@/config/countries';
 import api from '@/utils/api';
 
-const DELAY_MS = 20000;               // show after 20 seconds on the site
+const DELAY_MS = 5000;                // show after 5 seconds on the site
 const SNOOZE_MS = 3 * 24 * 60 * 60 * 1000; // don't show again for 3 days after close/submit
 const STORAGE_KEY = 'px_lead_popup_until';
 
