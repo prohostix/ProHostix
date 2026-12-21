@@ -194,15 +194,9 @@ export default function CEOProfilePage() {
 
                     <div className="mb-16 border-t border-white/10 pt-16 relative">
                         <h3 className="text-3xl font-black uppercase tracking-tight mb-6">Why He Matters</h3>
-                        <p className="text-white/70 leading-relaxed mb-12">
+                        <p className="text-white/70 leading-relaxed">
                             Dilshad Ashraf belongs to the cohort of young Indian founders increasingly watched by the industry: builders who pair engineering discipline with a strategist's view of markets. His trajectory — from a system-thinker in Calicut to the CEO of a registered Indian LLP architecting sector-scale platforms — reads like the early chapters of the country's next great enterprise software story. The education sector is his proving ground; the ambition, by all accounts, is the global technology landscape.
                         </p>
-                        
-                        <div className="text-center p-8 rounded-3xl bg-emerald-500/10 border border-emerald-500/20">
-                            <p className="text-xl md:text-2xl font-black uppercase tracking-widest text-emerald-400 m-0">
-                                The name to remember. <br className="md:hidden" /><span className="text-white">The system-builder to watch.</span>
-                            </p>
-                        </div>
                     </div>
                 </article>
             </div>
