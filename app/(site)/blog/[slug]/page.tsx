@@ -1,5 +1,8 @@
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import BlogDetailClient from '@/components/blog/BlogDetailClient';
+import RelatedInternalLinks from '@/components/common/RelatedInternalLinks';
+import { SERVICES, SOLUTIONS, CASE_STUDIES } from '@/data/staticContent';
 import { blogContent } from '@/config/blog/blogContent';
 import { getAbsoluteImageUrl } from '@/utils/imageUrl';
 export const dynamic = 'force-dynamic';
@@ -95,8 +98,27 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     const post = await getPost(slug);
 
     if (!post) {
-        return <div>Post not found</div>;
+        return notFound();
     }
+
+    const relatedServiceItems = SERVICES.slice(0, 3).map((s: any) => ({
+        title: s.title,
+        description: s.description,
+        href: `/services/${s.slug}`,
+    }));
+
+    const relatedSolutionItems = SOLUTIONS.slice(0, 3).map((s: any) => ({
+        title: s.title,
+        description: s.description,
+        href: `/solutions/${s.slug}`,
+    }));
+
+    const relatedCaseStudyItems = CASE_STUDIES.slice(0, 3).map((c: any) => ({
+        title: c.title,
+        description: c.description,
+        href: `/case-studies/${c.slug}`,
+        badge: c.industry,
+    }));
 
     const blogSchema = {
         "@context": "https://schema.org",
@@ -130,6 +152,30 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
             />
             <BlogDetailClient post={post} />
+            <RelatedInternalLinks
+                heading="Explore Our Services, Solutions & Work"
+                subheading="Turn insights into execution with ProHostix custom engineering teams."
+                groups={[
+                    {
+                        title: 'Engineering Services',
+                        viewAllHref: '/services',
+                        viewAllLabel: 'All Services',
+                        items: relatedServiceItems,
+                    },
+                    {
+                        title: 'Enterprise Solutions',
+                        viewAllHref: '/solutions',
+                        viewAllLabel: 'All Solutions',
+                        items: relatedSolutionItems,
+                    },
+                    {
+                        title: 'Case Studies',
+                        viewAllHref: '/case-studies',
+                        viewAllLabel: 'All Work',
+                        items: relatedCaseStudyItems,
+                    },
+                ]}
+            />
         </>
     );
 }

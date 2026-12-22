@@ -2,7 +2,8 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import CaseStudyDetailClient from '@/components/case-studies/CaseStudyDetailClient';
-import { CASE_STUDIES } from '@/data/staticContent';
+import RelatedInternalLinks from '@/components/common/RelatedInternalLinks';
+import { CASE_STUDIES, SERVICES, SOLUTIONS } from '@/data/staticContent';
 import { getAbsoluteImageUrl } from '@/utils/imageUrl';
 
 export const dynamic = 'force-dynamic';
@@ -44,6 +45,27 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         return notFound();
     }
 
+    const relatedCaseStudyItems = CASE_STUDIES.filter((c: any) => c.slug !== slug)
+        .slice(0, 3)
+        .map((c: any) => ({
+            title: c.title,
+            description: c.description,
+            href: `/case-studies/${c.slug}`,
+            badge: c.industry,
+        }));
+
+    const relatedSolutionItems = SOLUTIONS.slice(0, 3).map((s: any) => ({
+        title: s.title,
+        description: s.description,
+        href: `/solutions/${s.slug}`,
+    }));
+
+    const relatedServiceItems = SERVICES.slice(0, 3).map((s: any) => ({
+        title: s.title,
+        description: s.description,
+        href: `/services/${s.slug}`,
+    }));
+
     const articleSchema = {
         "@context": "https://schema.org",
         "@type": "Article",
@@ -75,6 +97,30 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
             />
             <CaseStudyDetailClient study={study} />
+            <RelatedInternalLinks
+                heading="More Case Studies & Related Capabilities"
+                subheading="Explore other enterprise builds and the core services behind them."
+                groups={[
+                    {
+                        title: 'More Case Studies',
+                        viewAllHref: '/case-studies',
+                        viewAllLabel: 'All Work',
+                        items: relatedCaseStudyItems,
+                    },
+                    {
+                        title: 'Related Solutions',
+                        viewAllHref: '/solutions',
+                        viewAllLabel: 'All Solutions',
+                        items: relatedSolutionItems,
+                    },
+                    {
+                        title: 'Engineering Services',
+                        viewAllHref: '/services',
+                        viewAllLabel: 'All Services',
+                        items: relatedServiceItems,
+                    },
+                ]}
+            />
         </>
     );
 }
