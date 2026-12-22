@@ -25,12 +25,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         '/terms'
     ];
 
-    const staticRoutes = staticPaths.map((route) => ({
-        url: `${baseUrl}${route}`,
-        lastModified: new Date(),
-        changeFrequency: 'weekly' as const,
-        priority: route === '' ? 1 : 0.8,
-    }));
+    const staticRoutes = staticPaths.map((route) => {
+        const isLegal = route === '/privacy' || route === '/terms';
+        return {
+            url: `${baseUrl}${route}`,
+            lastModified: new Date(),
+            changeFrequency: (isLegal ? 'yearly' : 'weekly') as 'yearly' | 'weekly',
+            priority: route === '' ? 1 : isLegal ? 0.3 : 0.8,
+        };
+    });
 
     try {
         await dbConnect();
