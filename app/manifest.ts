@@ -2,9 +2,9 @@ import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'ProHostix | Custom Software Development Company',
+    name: 'ProHostix | SaaS, Software Development & IT Consulting',
     short_name: 'ProHostix',
-    description: 'ProHostix is a custom software development company in Noida, specializing in ERP systems, CRM platforms, SaaS products, web & mobile apps, and cloud architecture.',
+    description: 'ProHostix is a SaaS, software development, and IT consulting company specializing in SaaS products, ERP systems, CRM platforms, web & mobile apps, and cloud architecture.',
     start_url: '/',
     display: 'standalone',
     background_color: '#000000',

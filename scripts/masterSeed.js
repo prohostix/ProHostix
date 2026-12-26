@@ -621,8 +621,8 @@ const socialLinksData = [
 const seoData = [
     {
         page: 'home',
-        title: 'ProHostix | Custom Software Development Company',
-        description: 'ProHostix is a custom software development company building ERP systems, SaaS platforms, web & mobile apps, and cloud architectures for growing businesses worldwide.',
+        title: 'ProHostix | SaaS, Software Development & IT Consulting',
+        description: 'ProHostix is a SaaS, software development, and IT consulting company building scalable SaaS platforms, ERP & CRM systems, web & mobile apps, and cloud architectures.',
         keywords: [
             'software development company',
             'custom software development',
@@ -718,8 +718,8 @@ const seoData = [
     },
     {
         page: 'company',
-        title: 'About Us | Custom Software Development Company',
-        description: 'ProHostix is a custom software development company. Meet our leadership team and learn how we architect scalable ERP systems, SaaS platforms, and enterprise software.',
+        title: 'About Us | SaaS, Software Development & IT Consulting',
+        description: 'ProHostix is a SaaS, software development, and IT consulting company. Meet our leadership team and learn how we architect scalable SaaS platforms, ERP systems, and enterprise software.',
         keywords: [
             'about software company',
             'software development company',

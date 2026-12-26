@@ -42,37 +42,36 @@ export async function generateMetadata(): Promise<Metadata> {
     }
 
     return {
-        title: { absolute: 'ProHostix | Custom Software Development Company' },
-        description: 'ProHostix is a custom software development company building ERP systems, SaaS platforms, web & mobile apps, and cloud architectures for growing businesses worldwide.',
+        title: { absolute: 'ProHostix | SaaS, Software Development & IT Consulting' },
+        description: 'ProHostix is a SaaS, software development, and IT consulting company building scalable SaaS platforms, ERP & CRM systems, web & mobile apps, and cloud architectures.',
         keywords: [
+            'SaaS company',
+            'SaaS development',
             'software development company',
+            'IT consulting',
+            'IT consulting services',
             'custom software development',
             'IT company',
             'ERP development company',
-            'SaaS development',
             'web application development',
             'mobile app development',
-            'software agency',
             'enterprise software company',
             'cloud architecture',
-            'software development company in Noida',
-            'IT companies in Noida',
-            'software services Noida',
             'top IT company in India',
             'enterprise software development India'
         ],
         openGraph: {
             type: 'website',
-            title: 'ProHostix | Custom Software Development Company',
-            description: 'Building ERP systems, SaaS platforms, web & mobile apps, and cloud architectures for growing businesses.',
+            title: 'ProHostix | SaaS, Software Development & IT Consulting',
+            description: 'SaaS platforms, custom software development, and IT consulting for growing businesses worldwide.',
             url: 'https://www.prohostix.com',
             siteName: 'ProHostix',
-            images: [{ url: '/hero-ai.jpg', width: 1200, height: 630, alt: 'ProHostix - Custom Software Development' }],
+            images: [{ url: '/hero-ai.jpg', width: 1200, height: 630, alt: 'ProHostix - SaaS, Software Development & IT Consulting' }],
         },
         twitter: {
             card: 'summary_large_image',
-            title: 'ProHostix | Custom Software Development Company',
-            description: 'Building ERP systems, SaaS platforms, web & mobile apps, and cloud architectures for growing businesses.',
+            title: 'ProHostix | SaaS, Software Development & IT Consulting',
+            description: 'SaaS platforms, custom software development, and IT consulting for growing businesses worldwide.',
             images: ['/hero-ai.jpg'],
         },
         alternates: { 

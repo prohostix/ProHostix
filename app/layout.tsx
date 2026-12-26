@@ -9,11 +9,14 @@ import { Toaster } from 'react-hot-toast';
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || 'https://www.prohostix.com'),
   title: {
-    default: "ProHostix | Custom Software Development Company",
+    default: "ProHostix | SaaS, Software Development & IT Consulting",
     template: "%s | ProHostix"
   },
-  description: "ProHostix is a custom software development company specializing in ERP systems, CRM platforms, SaaS products, web & mobile apps, and cloud architecture for growing businesses.",
+  description: "ProHostix is a SaaS, software development, and IT consulting company specializing in SaaS products, ERP & CRM platforms, web & mobile apps, and cloud architecture for growing businesses.",
   keywords: [
+    "SaaS company",
+    "IT consulting",
+    "IT consulting services",
     "software development company",
     "IT company",
     "custom software development",
@@ -27,7 +30,6 @@ export const metadata: Metadata = {
     "offshore software development",
     "digital transformation agency",
     "global IT services",
-    "custom software agency",
     "ProHostix",
     "remote software engineering teams",
     "B2B software solutions",
@@ -53,21 +55,21 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.prohostix.com",
     siteName: "ProHostix",
-    title: "ProHostix | Custom Software Development Company",
-    description: "ProHostix builds intelligent, scalable digital solutions — from custom ERPs and SaaS platforms to cloud architectures — for growing businesses worldwide.",
+    title: "ProHostix | SaaS, Software Development & IT Consulting",
+    description: "ProHostix delivers SaaS platforms, custom software development, and strategic IT consulting — from ERPs and CRMs to cloud architectures — for growing businesses worldwide.",
     images: [
       {
         url: "/hero-ai.jpg",
         width: 1200,
         height: 630,
-        alt: "ProHostix - Custom Software Development Company",
+        alt: "ProHostix - SaaS, Software Development & IT Consulting",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "ProHostix | Custom Software Development Company",
-    description: "ProHostix builds intelligent, scalable digital solutions — from custom ERPs and SaaS platforms to cloud architectures — for growing businesses worldwide.",
+    title: "ProHostix | SaaS, Software Development & IT Consulting",
+    description: "ProHostix delivers SaaS platforms, custom software development, and strategic IT consulting — from ERPs and CRMs to cloud architectures — for growing businesses worldwide.",
     images: ["/hero-ai.jpg"],
     creator: "@prohostix",
     site: "@prohostix",
@@ -94,7 +96,7 @@ export default function RootLayout({
     "name": "ProHostix",
     "url": "https://www.prohostix.com",
     "logo": "https://www.prohostix.com/logo.png",
-    "description": "ProHostix is a global custom software development company, specializing in ERP systems, CRM platforms, SaaS products, web & mobile apps, and cloud architecture.",
+    "description": "ProHostix is a global SaaS, software development, and IT consulting company specializing in SaaS products, ERP systems, CRM platforms, web & mobile apps, and cloud architecture.",
     "foundingDate": "2020",
     "address": {
       "@type": "PostalAddress",

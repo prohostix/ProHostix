@@ -2,10 +2,12 @@ import type { Metadata } from 'next';
 import CompanyClient from './CompanyClient';
 
 export const metadata: Metadata = {
-    title: 'About Us | Custom Software Development Company',
-    description: 'ProHostix is a custom software development company. Meet our leadership team and learn how we architect scalable ERP systems, SaaS platforms, and enterprise software.',
+    title: 'About Us | SaaS, Software Development & IT Consulting',
+    description: 'ProHostix is a SaaS, software development, and IT consulting company. Meet our leadership team and learn how we architect scalable SaaS platforms, ERP systems, and enterprise software.',
     keywords: [
         'about software company',
+        'SaaS company',
+        'IT consulting company',
         'software development company',
         'IT company about us',
         'custom software team',
@@ -16,8 +18,8 @@ export const metadata: Metadata = {
         'tech company about',
     ],
     openGraph: {
-        title: 'About ProHostix | Custom Software Development Company',
-        description: 'Meet the team behind ProHostix — architects, engineers, and strategists building scalable software for growing businesses.',
+        title: 'About ProHostix | SaaS, Software Development & IT Consulting',
+        description: 'Meet the team behind ProHostix — architects, engineers, and IT consultants building scalable SaaS platforms and enterprise software.',
         url: 'https://www.prohostix.com/company',
     },
     alternates: {
