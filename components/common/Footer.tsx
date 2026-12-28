@@ -146,6 +146,21 @@ const Footer = () => {
                         <div className="hidden sm:block h-1 w-1 rounded-full bg-white/10" />
                         <Link href="/terms" onClick={() => window.scrollTo(0, 0)} className="text-white/30 hover:text-white transition-colors text-xs">Terms of Service</Link>
                     </div>
+
+                    {/* D&B DUNS Registered Seal */}
+                    <div className="flex items-center justify-center shrink-0">
+                        <iframe
+                            id="Iframe1"
+                            src="https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1"
+                            title="Dun & Bradstreet D-U-N-S Registered Seal"
+                            width="114"
+                            height="97"
+                            frameBorder="0"
+                            scrolling="no"
+                            referrerPolicy="origin-when-cross-origin"
+                            className="border-0 bg-transparent overflow-hidden"
+                        />
+                    </div>
                 </div>
             </div>
         </footer>
